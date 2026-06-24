@@ -6,21 +6,21 @@ gem "json", "~> 2.3"
 gem 'asciidoctor', '~> 2.0.10'
 gem "coderay", "~> 1.1"
 gem 'asciidoctor-diagram', '~> 2.0.0'
-gem 'asciidoctor-pdf', '~> 1.5.0.beta.5'
+gem 'asciidoctor-pdf', '~> 2.3.24'
 
 gem "test-unit", "~> 3.3"
-gem 'simplecov', '~> 0.18'
+gem 'simplecov', '~> 0.22'
 gem "simplecov-lcov", "~> 0.8.0"
 gem "minitest", "~> 5.14"
 gem "minitest-color", "~> 0.0.2"
 
-gem "concurrent-ruby", "~> 1.1"
+gem "concurrent-ruby", "~> 1.3"
 gem "thread", "~> 0.2.2"
 
 gem "rubocop", "~> 0.69.0"
 gem "rubocop-performance", "~> 1.3"
 gem "rubocop-jekyll", "~> 0.11.0"
-gem 'rubycritic', '~> 4.3', '>= 4.3.1'
+gem 'rubycritic', '~> 4.12'
 gem "inch", "~> 0.8.0"
 gem "rdoc", "~> 6.3"
 gem "pry", "~> 0.12.2"
